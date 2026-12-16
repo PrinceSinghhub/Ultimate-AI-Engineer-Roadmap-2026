@@ -4,6 +4,8 @@
 **Ultimate AI Engineer Roadmap 2026** - built specifically for your context as an AI Architect building PrinceSinghAI, PrinceSinghDev, Multi-LLM orchestration, RoadmapAI, CodeLLM, and AskAI, Global AI Search
 
  Ultimate AI Engineer Roadmap 2026 - https://www.preparationstreet.com/trishul
+ 
+ Complete Roadmap Video - https://www.youtube.com/watch?v=7Gxu-VCPJ0A
 
 ## 🎥 Watch Complete Video
 
@@ -35,7 +37,7 @@ The roadmap starts from absolute zero and goes all the way to production-grade A
 Every phase has **3 projects** 
 - Easy 🟢
 - Medium 🟡
-- Hard 🔴) 
+- Hard 🔴
 
 51 projects total. The capstone is the full 
 
