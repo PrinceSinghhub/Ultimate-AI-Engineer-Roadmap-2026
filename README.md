@@ -1531,6 +1531,7 @@ User Query → Embed → Retrieve Top-K Chunks
 - vLLM - high-throughput LLM serving (PagedAttention)
 - TGI (Text Generation Inference) - HuggingFace
 - LiteLLM - unified API for all providers
+- [Bifrost](https://github.com/maximhq/bifrost) - high-performance AI gateway for multi-provider routing, automatic failover, load balancing, and governance
 - NVIDIA NIM - production-grade inference
 
 ### 12.6 Containerization & Orchestration
